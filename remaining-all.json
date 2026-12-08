@@ -5340,9 +5340,6 @@
   "special timing": {
     "needer": 0.2
   },
-  "spectacles": {
-    "improver": 0.2
-  },
   "speed": {
     "measurer": 0.2,
     "restricter": 0.25
