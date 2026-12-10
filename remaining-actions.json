@@ -1053,12 +1053,6 @@
     "cooker": 0.3333333333333333,
     "eater": 1
   },
-  "children": {
-    "adopter": 1,
-    "borner": 0.25,
-    "educater": 0.3333333333333333,
-    "teacher": 0.2
-  },
   "chips": {
     "maker": 0.3333333333333333
   },
