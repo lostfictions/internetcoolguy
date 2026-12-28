@@ -5012,10 +5012,6 @@
   "special timing": {
     "needer": 0.2
   },
-  "speed": {
-    "measurer": 0.2,
-    "restricter": 0.25
-  },
   "spices": {
     "user": 0.3333333333333333
   },
